@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="244" viewBox="0 0 1060 244" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', 'Apple SD Gothic Neo', 'PingFang SC', 'Noto Sans CJK KR', 'Noto Sans CJK SC', sans-serif">
+<rect width="1060" height="244" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" font-weight="600" fill="#111827">Memory bandwidth (GB/s)</text>
+<rect x="20" y="46" width="14" height="14" rx="3" fill="#64748b"/>
+<text x="40" y="58" font-size="13" fill="#374151">Official (spec sheet)</text>
+<line x1="500.0" y1="72" x2="500.0" y2="180" stroke="#e5e7eb"/>
+<text x="500.0" y="198" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+<line x1="594.0" y1="72" x2="594.0" y2="180" stroke="#e5e7eb"/>
+<text x="594.0" y="198" font-size="12" fill="#6b7280" text-anchor="middle">130</text>
+<line x1="688.0" y1="72" x2="688.0" y2="180" stroke="#e5e7eb"/>
+<text x="688.0" y="198" font-size="12" fill="#6b7280" text-anchor="middle">260</text>
+<line x1="782.0" y1="72" x2="782.0" y2="180" stroke="#e5e7eb"/>
+<text x="782.0" y="198" font-size="12" fill="#6b7280" text-anchor="middle">390</text>
+<line x1="876.0" y1="72" x2="876.0" y2="180" stroke="#e5e7eb"/>
+<text x="876.0" y="198" font-size="12" fill="#6b7280" text-anchor="middle">520</text>
+<line x1="970.0" y1="72" x2="970.0" y2="180" stroke="#e5e7eb"/>
+<text x="970.0" y="198" font-size="12" fill="#6b7280" text-anchor="middle">650</text>
+<text x="490" y="99" font-size="14" fill="#111827" text-anchor="end">Mac M4/M5 Max</text>
+<rect x="500" y="85" width="441.1" height="20" rx="3" fill="#64748b" fill-opacity="0.35"/>
+<rect x="500" y="85" width="296.5" height="20" rx="3" fill="#64748b"/>
+<text x="949.1" y="100" font-size="13" fill="#111827">410 to 610</text>
+<text x="490" y="133" font-size="14" fill="#111827" text-anchor="end">Mac M5 Pro</text>
+<rect x="500" y="119" width="222.0" height="20" rx="3" fill="#64748b" fill-opacity="0.35"/>
+<rect x="500" y="119" width="222.0" height="20" rx="3" fill="#64748b"/>
+<text x="730.0" y="134" font-size="13" fill="#111827">307</text>
+<text x="490" y="167" font-size="14" fill="#111827" text-anchor="end">Mac M4 Pro</text>
+<rect x="500" y="153" width="197.4" height="20" rx="3" fill="#64748b" fill-opacity="0.35"/>
+<rect x="500" y="153" width="197.4" height="20" rx="3" fill="#64748b"/>
+<text x="705.4" y="168" font-size="13" fill="#111827">273</text>
+<text x="20" y="230" font-size="12" fill="#6b7280">Decode speed rises roughly with memory bandwidth.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="312" viewBox="0 0 1060 312" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', 'Apple SD Gothic Neo', 'PingFang SC', 'Noto Sans CJK KR', 'Noto Sans CJK SC', sans-serif">
+<rect width="1060" height="312" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" font-weight="600" fill="#111827">Mac 티어: 이 가이드의 최대 컨텍스트 (K 토큰)</text>
+<rect x="20" y="46" width="14" height="14" rx="3" fill="#2563eb"/>
+<text x="40" y="58" font-size="13" fill="#374151">이 저장소</text>
+<line x1="500.0" y1="72" x2="500.0" y2="248" stroke="#e5e7eb"/>
+<text x="500.0" y="266" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+<line x1="594.0" y1="72" x2="594.0" y2="248" stroke="#e5e7eb"/>
+<text x="594.0" y="266" font-size="12" fill="#6b7280" text-anchor="middle">200</text>
+<line x1="688.0" y1="72" x2="688.0" y2="248" stroke="#e5e7eb"/>
+<text x="688.0" y="266" font-size="12" fill="#6b7280" text-anchor="middle">400</text>
+<line x1="782.0" y1="72" x2="782.0" y2="248" stroke="#e5e7eb"/>
+<text x="782.0" y="266" font-size="12" fill="#6b7280" text-anchor="middle">600</text>
+<line x1="876.0" y1="72" x2="876.0" y2="248" stroke="#e5e7eb"/>
+<text x="876.0" y="266" font-size="12" fill="#6b7280" text-anchor="middle">800</text>
+<line x1="970.0" y1="72" x2="970.0" y2="248" stroke="#e5e7eb"/>
+<text x="970.0" y="266" font-size="12" fill="#6b7280" text-anchor="middle">1,000</text>
+<text x="490" y="99" font-size="14" fill="#111827" text-anchor="end">24GB · --max-memory 16G</text>
+<rect x="500" y="85" width="60.2" height="20" rx="3" fill="#2563eb" fill-opacity="0.35"/>
+<rect x="500" y="85" width="60.2" height="20" rx="3" fill="#2563eb"/>
+<text x="568.2" y="100" font-size="13" fill="#111827">128</text>
+<text x="490" y="133" font-size="14" fill="#111827" text-anchor="end">32GB · --max-memory 24G</text>
+<rect x="500" y="119" width="94.0" height="20" rx="3" fill="#2563eb" fill-opacity="0.35"/>
+<rect x="500" y="119" width="94.0" height="20" rx="3" fill="#2563eb"/>
+<text x="602.0" y="134" font-size="13" fill="#111827">200</text>
+<text x="490" y="167" font-size="14" fill="#111827" text-anchor="end">48GB · --max-memory 34G</text>
+<rect x="500" y="153" width="240.6" height="20" rx="3" fill="#2563eb" fill-opacity="0.35"/>
+<rect x="500" y="153" width="240.6" height="20" rx="3" fill="#2563eb"/>
+<text x="748.6" y="168" font-size="13" fill="#111827">512</text>
+<text x="490" y="201" font-size="14" fill="#111827" text-anchor="end">64GB · --max-memory 34G</text>
+<rect x="500" y="187" width="459.0" height="20" rx="3" fill="#2563eb" fill-opacity="0.35"/>
+<rect x="500" y="187" width="459.0" height="20" rx="3" fill="#2563eb"/>
+<text x="967.0" y="202" font-size="13" fill="#111827">1M</text>
+<text x="490" y="235" font-size="14" fill="#111827" text-anchor="end">128GB · --max-memory 64G</text>
+<rect x="500" y="221" width="459.0" height="20" rx="3" fill="#2563eb" fill-opacity="0.35"/>
+<rect x="500" y="221" width="459.0" height="20" rx="3" fill="#2563eb"/>
+<text x="967.0" y="236" font-size="13" fill="#111827">1M</text>
+<text x="20" y="298" font-size="12" fill="#6b7280">Splash K = 1,024 토큰, 1M = 1,000,000. 설정은 scripts/preflight.sh 기준.</text>
+</svg>

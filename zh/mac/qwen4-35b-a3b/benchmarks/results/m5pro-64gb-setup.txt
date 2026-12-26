@@ -1,0 +1,22 @@
+Setup record for the m5pro-64gb-* runs (12/16). Lines quoted from the Splash server logs and tools.
+
+Install
+  brew install incoai/tap/splash          -> incoai/tap/splash 1.8.2 (Homebrew bottle)
+  splash --version                        -> Splash 1.8.2
+  git clone --depth 1 https://github.com/incoai/splash ~/splash-src
+                                          -> commit dc47951c3e2b778f3acae00dfd598eaa1be59c1b (speed.py)
+
+First start: scripts/splash_start.sh 64 (downloads)
+  Tier 64GB: --max-memory 34G --max-context 1M --port 8000 (reasoning effort low)
+  Fetching 1 file(s), 0.79 GB, from incoai/Qwen4-35B-A3B-DFlash2@c5a9152602aa; cached files are reused.
+  Installing unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M as Qwen4-35B-A3B (gguf); draft incoai/Qwen4-35B-A3B-DFlash2; vision enabled.
+  Fetching 3 file(s), 36.09 GB, from unsloth/Qwen4-35B-A3B-GGUF@3260a77d6f04; cached files are reused.
+  Routed experts load with their layers: memory holds their 19233 MiB (--expert-memory auto).
+  Runtime precision on GPU family 10 with 20 cores: weights original, as their files store them (--weights), KV cache int8 (--kv-format), cached states int8 (--cached-states), activations bf16 (--activations).
+  Ready · unsloth/Qwen4-35B-A3B-GGUF:UD-Q4_K_M · context 1,000,000 · http://127.0.0.1:8000
+
+Server for each run
+  extra-first-run, extra-sampled, extra-long128k, extra-long256k: the first start above, one server, in that order.
+  standard-a, standard-b, reasoning-high, reasoning-high-1lane: each on a fresh server started with
+    scripts/splash_start.sh 64 --offline
+  (same Tier 64GB line; the .meta.json files record the server flags and limits).
