@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="448" viewBox="0 0 1060 448" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', 'Apple SD Gothic Neo', 'PingFang SC', 'Noto Sans CJK KR', 'Noto Sans CJK SC', sans-serif">
+<rect width="1060" height="448" fill="#ffffff"/>
+<text x="20" y="32" font-size="20" font-weight="600" fill="#111827">Qwen4-35B-A3B 디코드 속도, 요청 1개 (tok/s)</text>
+<rect x="20" y="46" width="14" height="14" rx="3" fill="#ea580c"/>
+<text x="40" y="58" font-size="13" fill="#374151">커뮤니티</text>
+<rect x="112" y="46" width="14" height="14" rx="3" fill="#9333ea"/>
+<text x="132" y="58" font-size="13" fill="#374151">커뮤니티 (출처 영상)</text>
+<rect x="286.0" y="46" width="14" height="14" rx="3" fill="#2563eb"/>
+<text x="306.0" y="58" font-size="13" fill="#374151">이 저장소</text>
+<rect x="385.5" y="46" width="14" height="14" rx="3" fill="#0d9488"/>
+<text x="405.5" y="58" font-size="13" fill="#374151">공식 (Unsloth)</text>
+<line x1="500.0" y1="72" x2="500.0" y2="384" stroke="#e5e7eb"/>
+<text x="500.0" y="402" font-size="12" fill="#6b7280" text-anchor="middle">0</text>
+<line x1="594.0" y1="72" x2="594.0" y2="384" stroke="#e5e7eb"/>
+<text x="594.0" y="402" font-size="12" fill="#6b7280" text-anchor="middle">80</text>
+<line x1="688.0" y1="72" x2="688.0" y2="384" stroke="#e5e7eb"/>
+<text x="688.0" y="402" font-size="12" fill="#6b7280" text-anchor="middle">160</text>
+<line x1="782.0" y1="72" x2="782.0" y2="384" stroke="#e5e7eb"/>
+<text x="782.0" y="402" font-size="12" fill="#6b7280" text-anchor="middle">240</text>
+<line x1="876.0" y1="72" x2="876.0" y2="384" stroke="#e5e7eb"/>
+<text x="876.0" y="402" font-size="12" fill="#6b7280" text-anchor="middle">320</text>
+<line x1="970.0" y1="72" x2="970.0" y2="384" stroke="#e5e7eb"/>
+<text x="970.0" y="402" font-size="12" fill="#6b7280" text-anchor="middle">400</text>
+<text x="490" y="99" font-size="14" fill="#111827" text-anchor="end">Mac Studio M5 Ultra 96GB · Splash 1.8.1 · 짧은 프롬프트</text>
+<rect x="500" y="85" width="444.1" height="20" rx="3" fill="#ea580c" fill-opacity="0.35"/>
+<rect x="500" y="85" width="444.1" height="20" rx="3" fill="#ea580c"/>
+<text x="952.1" y="100" font-size="13" fill="#111827">378</text>
+<text x="490" y="133" font-size="14" fill="#111827" text-anchor="end">Mac M5 Max 64GB · Splash 1.7.7 · 짧은 코드 작업</text>
+<rect x="500" y="119" width="326.6" height="20" rx="3" fill="#9333ea" fill-opacity="0.35"/>
+<rect x="500" y="119" width="317.2" height="20" rx="3" fill="#9333ea"/>
+<text x="834.6" y="134" font-size="13" fill="#111827">270~278</text>
+<text x="490" y="167" font-size="14" fill="#111827" text-anchor="end">Mac M5 Pro 64GB · Splash 1.8.2 · 코딩 프롬프트</text>
+<rect x="500" y="153" width="256.3" height="20" rx="3" fill="#2563eb" fill-opacity="0.35"/>
+<rect x="500" y="153" width="236.3" height="20" rx="3" fill="#2563eb"/>
+<text x="764.3" y="168" font-size="13" fill="#111827">201.1~218.1</text>
+<text x="490" y="201" font-size="14" fill="#111827" text-anchor="end">Mac M5 Max 64GB · Splash · 33K 컨텍스트</text>
+<rect x="500" y="187" width="243.2" height="20" rx="3" fill="#9333ea" fill-opacity="0.35"/>
+<rect x="500" y="187" width="206.8" height="20" rx="3" fill="#9333ea"/>
+<text x="751.2" y="202" font-size="13" fill="#111827">176~207</text>
+<text x="490" y="235" font-size="14" fill="#111827" text-anchor="end">Mac Studio M5 Ultra 96GB · llama.cpp b13044 + MTP</text>
+<rect x="500" y="221" width="190.3" height="20" rx="3" fill="#ea580c" fill-opacity="0.35"/>
+<rect x="500" y="221" width="190.3" height="20" rx="3" fill="#ea580c"/>
+<text x="698.4" y="236" font-size="13" fill="#111827">162</text>
+<text x="490" y="269" font-size="14" fill="#111827" text-anchor="end">Mac M5 Pro 48GB · Splash 1.8.0 · 코딩 답변 1개</text>
+<rect x="500" y="255" width="177.0" height="20" rx="3" fill="#ea580c" fill-opacity="0.35"/>
+<rect x="500" y="255" width="177.0" height="20" rx="3" fill="#ea580c"/>
+<text x="685.0" y="270" font-size="13" fill="#111827">150.6</text>
+<text x="490" y="303" font-size="14" fill="#111827" text-anchor="end">Mac M5 Max 128GB · llama.cpp + MTP</text>
+<rect x="500" y="289" width="139.2" height="20" rx="3" fill="#0d9488" fill-opacity="0.35"/>
+<rect x="500" y="289" width="139.2" height="20" rx="3" fill="#0d9488"/>
+<text x="647.2" y="304" font-size="13" fill="#111827">118.5</text>
+<text x="490" y="337" font-size="14" fill="#111827" text-anchor="end">Mac mini M5 Pro 24GB · llama.cpp</text>
+<rect x="500" y="323" width="59.9" height="20" rx="3" fill="#ea580c" fill-opacity="0.35"/>
+<rect x="500" y="323" width="49.4" height="20" rx="3" fill="#ea580c"/>
+<text x="567.9" y="338" font-size="13" fill="#111827">42~51</text>
+<text x="490" y="371" font-size="14" fill="#111827" text-anchor="end">Mac M5 24GB · UD-IQ2_M + MTP</text>
+<rect x="500" y="357" width="47.0" height="20" rx="3" fill="#ea580c" fill-opacity="0.35"/>
+<rect x="500" y="357" width="47.0" height="20" rx="3" fill="#ea580c"/>
+<text x="555.0" y="372" font-size="13" fill="#111827">40</text>
+<text x="20" y="434" font-size="12" fill="#6b7280">엔진, 양자화, 드래프트, 프롬프트가 서로 다르므로 대략적으로만 비교하세요. 출처: docs/05.</text>
+</svg>
